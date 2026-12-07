@@ -39,6 +39,7 @@
       <li><strong>계정 (Firebase Authentication)</strong>: 사용자 ID, 로그인한 계정의 이메일 주소와 이름(Google·Apple이 알려 주는 것. Apple의 「이메일 가리기」를 고르면 Apple이 만든 대리 주소), 로그인 방식, 가입일.</li>
       <li><strong>게임 기록 백업 (Cloud Firestore)</strong>: 어디까지 깼는지(단계·장소), 본 이야기 장면, 시급(게임 안 재화), 매장 꾸미기 단계, 광고 제거·초보 묶음을 샀는지 여부, 마지막 저장 시각. 기기를 바꿔도 이어 할 수 있게 하려는 목적이며, 계정을 삭제하면 바로 지웁니다.</li>
       <li><strong>광고 (Google AdMob)</strong>: 광고를 보여 주고 성과를 재기 위해 Google이 광고 ID(Android 광고 ID, iOS IDFA), 기기 정보(기종, 운영체제, 언어), IP 주소로 추정한 대략적인 위치, 광고 노출·클릭 기록, 비정상 종료 정보를 수집합니다. 자세한 내용은 <a href="https://policies.google.com/technologies/partner-sites">Google이 파트너 사이트·앱의 정보를 사용하는 방법</a>을 참고하세요.</li>
+      <li><strong>이용 통계 (Google Analytics for Firebase)</strong>: 어느 판을 시작·완료했는지, 광고·상점 이용 같은 앱 사용 기록과 기기 정보, 앱 인스턴스 ID를 모아 게임을 고치는 데 씁니다. 이름·이메일 같은 개인정보는 넣지 않습니다.</li>
       <li><strong>결제 (Google Play 결제, Apple App Store)</strong>: 광고 제거, 초보 묶음, 시급 꾸러미 결제는 Google 또는 Apple이 처리합니다. 운영자는 카드 번호 같은 결제 정보를 받지 않습니다.</li>
     </ul>
 
@@ -46,6 +47,7 @@
     <ul>
       <li>장소 지도 아래에 배너 광고, 판이 끝난 뒤 가끔 전면 광고가 나옵니다. 되살아나기·시급 두 배는 이용자가 고를 때만 보상형 광고를 봅니다.</li>
       <li>Android에서는 기기 설정 &gt; Google &gt; 광고에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+      <li>iOS에서는 처음 켤 때 「앱 추적 허용」을 묻습니다. 허용하지 않으면 IDFA를 쓰지 않고(맞춤 아닌 광고), 나중에 설정 &gt; 개인정보 보호 및 보안 &gt; 추적에서 바꿀 수 있습니다.</li>
       <li>광고 제거를 사면 배너와 전면 광고가 나오지 않습니다.</li>
     </ul>
 
@@ -79,6 +81,7 @@
       <li><strong>Account (Firebase Authentication)</strong>: user ID, the email address and name of the signed-in account (as provided by Google or Apple; with Apple’s “Hide My Email”, the relay address Apple creates), sign-in method, and sign-up date.</li>
       <li><strong>Game backup (Cloud Firestore)</strong>: how far you have progressed (stages and places), story scenes seen, wages (in-game currency), store upgrade levels, whether you bought Remove Ads or the Starter Pack, and the last save time, so you can continue on another device. Deleted immediately when you delete your account.</li>
       <li><strong>Ads (Google AdMob)</strong>: to show ads and measure them, Google collects the advertising ID (Android advertising ID, iOS IDFA), device information (model, OS, language), approximate location derived from your IP address, ad impressions and clicks, and crash information. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from sites or apps that use its services</a>.</li>
+      <li><strong>Usage statistics (Google Analytics for Firebase)</strong>: app usage events (such as which runs you start and finish, ad and shop use), device information and an app instance ID, used to improve the game. No names or email addresses are included.</li>
       <li><strong>Payments (Google Play Billing, Apple App Store)</strong>: purchases of Remove Ads, the Starter Pack and wage packs are processed by Google or Apple. We never receive payment details such as card numbers.</li>
     </ul>
 
@@ -86,6 +89,7 @@
     <ul>
       <li>A banner ad appears below the place map, and an interstitial ad sometimes appears after a run. Rewarded ads (revive, double wages) play only when you choose them.</li>
       <li>On Android, you can reset or delete your advertising ID in Settings &gt; Google &gt; Ads.</li>
+      <li>On iOS, the app asks for permission to track the first time you open it. If you decline, the IDFA is not used (non-personalized ads); you can change this later in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
       <li>Buying Remove Ads turns off banner and interstitial ads.</li>
     </ul>
 
