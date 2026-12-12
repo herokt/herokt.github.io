@@ -30,39 +30,98 @@
 
   <section id="ko" lang="ko">
     <h1>외울지니 개인정보처리방침</h1>
-    <p class="date">시행일: 2026년 12월 11일</p>
-    <p>소소랩(이하 “운영자”)은 외울지니 앱(영문명 memoGenie, 이하 “앱”)을 운영하면서 이용자의 개인정보를 다음과 같이 처리합니다.</p>
+    <p class="date">시행일: 2026년 12월 12일 (이전 버전: 2026년 12월 11일)</p>
+    <p>소소랩(이하 “운영자”)은 외울지니 앱(영문명 memoGenie, 이하 “앱”)을 운영하면서 이용자의 개인정보를 다음과 같이 처리합니다. 로그인하지 않아도 필기·읽기·체크·퀴즈 등 기본 기능은 모두 쓸 수 있으며, 이때 필기는 기기 안에만 저장됩니다.</p>
 
-    <h2>1. 수집하는 개인정보</h2>
-    <p>현재 버전의 앱은 개인정보를 수집하거나 운영자의 서버로 보내지 않습니다. 이용자가 입력한 필기와 메모는 기기 안에만 저장되며, 앱을 지우면 함께 지워집니다.</p>
+    <h2>1. 처리하는 정보와 목적</h2>
+    <ul>
+      <li><b>익명 식별자</b> (Firebase 익명 인증 ID): 앱을 처음 열 때 자동으로 만들어지며, 지니 크레딧 잔액과 결제 내역을 이용자별로 구분하는 데만 씁니다.</li>
+      <li><b>구글 계정 정보</b> (이메일, 이름, 프로필 사진 주소, 구글 계정 ID): 이용자가 직접 “구글로 로그인”을 누른 경우에만 받습니다. 로그인 유지, 기기 간 백업·동기화, 크레딧 지급에 씁니다.</li>
+      <li><b>백업 데이터</b> (과목·단원·필기 내용·체크·별표·학습 기록·앱 설정): 로그인한 이용자가 백업을 켜거나 “지금 백업”을 누른 경우에만 서버에 저장합니다. 다른 기기에서 받아오기 위해서만 씁니다.</li>
+      <li><b>AI 요청 내용</b>: 지니(AI) 기능을 쓸 때 이용자가 고른 필기 내용을 AI 모델에 보내 문제·요약을 만듭니다. 만들어진 결과는 이용자 기기(와 백업을 켠 경우 백업)에만 저장되고, 운영자는 요청 내용을 따로 보관하지 않습니다.</li>
+      <li><b>결제 정보</b>: 지니 플러스 구독과 크레딧 구매는 Google Play·App Store 결제로만 이뤄집니다. 운영자는 카드번호 등 결제 수단 정보를 받지 않으며, 구매 확인을 위해 스토어가 발급한 구매 토큰·상품 ID·구매 시각만 받습니다.</li>
+    </ul>
 
-    <h2>2. 앞으로 추가될 기능</h2>
-    <p>AI 요약·퀴즈, 크레딧 충전(인앱 결제), 암호화 백업처럼 정보를 처리하는 기능이 생기면, 그 기능이 나오기 전에 처리하는 항목·목적·보관 기간·국외 이전 여부를 이 방침에 적고 이 페이지에 알립니다.</p>
+    <h2>2. 보관 기간과 삭제</h2>
+    <ul>
+      <li>기기 안의 필기: 앱을 지우면 함께 지워집니다.</li>
+      <li>계정·백업·크레딧 정보: 이용자가 삭제를 요청하거나 계정을 지울 때까지 보관하고, 요청 후 30일 안에 지웁니다. 1년 넘게 로그인하지 않은 계정의 백업은 지울 수 있습니다.</li>
+      <li>결제 기록: 전자상거래법에 따라 5년간 보관합니다.</li>
+      <li>삭제 요청: 아래 문의 이메일로 로그인한 구글 계정 이메일을 적어 보내 주세요.</li>
+    </ul>
 
-    <h2>3. 제3자 제공</h2>
-    <p>운영자는 개인정보를 제3자에게 팔거나 제공하지 않습니다.</p>
+    <h2>3. 처리 위탁과 국외 이전</h2>
+    <ul>
+      <li><b>Google LLC</b> (Firebase 인증·Cloud Functions·Firestore, Google Cloud Vertex AI): 로그인, 백업 저장, 크레딧 관리, AI 모델 호출. 서버는 서울(asia-northeast3) 리전을 기본으로 쓰며, AI 모델 호출은 Google Cloud의 다른 국가 리전에서 처리될 수 있습니다. 이전 방법: 이용 시 네트워크로 전송.</li>
+      <li><b>Anthropic PBC</b> (Claude 모델, Google Cloud Vertex AI를 통해 제공): 지니 문제·요약 생성. AI 요청 내용은 모델 학습에 쓰이지 않습니다.</li>
+      <li><b>Google Play · Apple</b>: 인앱 결제 처리.</li>
+    </ul>
 
-    <h2>4. 이용 연령</h2>
-    <p>앱은 만 14세 이상을 대상으로 하며, 14세 미만 어린이의 개인정보를 일부러 수집하지 않습니다.</p>
+    <h2>4. 제3자 제공</h2>
+    <p>운영자는 개인정보를 팔거나 위 위탁 외의 제3자에게 제공하지 않습니다. 광고 추적이나 광고 식별자는 쓰지 않습니다.</p>
 
-    <h2>5. 문의</h2>
+    <h2>5. 어린이 개인정보</h2>
+    <p>만 14세 미만 이용자는 로그인 없이 기기 안에서만 앱을 쓸 수 있습니다. 만 14세 미만이 구글 로그인·백업·결제를 쓰려면 법정대리인의 동의가 필요하며, 법정대리인은 언제든 아래 이메일로 열람·삭제를 요청할 수 있습니다.</p>
+
+    <h2>6. 이용자의 권리</h2>
+    <p>이용자는 언제든 자신의 개인정보 열람·정정·삭제·처리 정지를 요청할 수 있고, 앱의 “내 정보”에서 로그아웃하거나 백업을 끌 수 있습니다.</p>
+
+    <h2>7. 안전성 확보</h2>
+    <p>모든 통신은 암호화(HTTPS)되며, 백업 데이터는 로그인한 본인만 읽고 쓸 수 있도록 서버에서 계정별로 분리해 저장합니다.</p>
+
+    <h2>8. 개인정보 보호책임자 · 문의</h2>
     <p>운영자: 소소랩<br>이메일: <a href="mailto:mycrewdeveloper@gmail.com">mycrewdeveloper@gmail.com</a></p>
+
+    <h2>9. 방침 변경</h2>
+    <p>이 방침이 바뀌면 시행 7일 전부터 이 페이지와 앱에서 알립니다.</p>
   </section>
 
   <section id="en" lang="en">
     <h1>memoGenie Privacy Policy</h1>
-    <p class="date">Effective: December 11, 2026</p>
-    <p>SoSoLab (“we”) operates the memoGenie app (Korean name 외울지니, the “app”).</p>
-    <h2>1. Information we collect</h2>
-    <p>The current version of the app does not collect personal information or send anything to our servers. Notes you write are stored only on your device and are deleted when you uninstall the app.</p>
-    <h2>2. Future features</h2>
-    <p>Before we release features that process information (AI summaries and quizzes, credit purchases, encrypted backup), we will update this policy with what is processed, why, how long it is kept, and any transfer abroad.</p>
-    <h2>3. Sharing</h2>
-    <p>We do not sell or share personal information with third parties.</p>
-    <h2>4. Age</h2>
-    <p>The app is intended for users aged 14 and over. We do not knowingly collect information from children under 14.</p>
-    <h2>5. Contact</h2>
+    <p class="date">Effective: December 12, 2026 (previous version: December 11, 2026)</p>
+    <p>SoSoLab (“we”) operates the memoGenie app (Korean name 외울지니, the “app”). All basic features work without signing in; in that case your notes stay on your device only.</p>
+
+    <h2>1. What we process and why</h2>
+    <ul>
+      <li><b>Anonymous ID</b> (Firebase anonymous auth): created on first launch, used only to keep track of your Genie credits and purchases.</li>
+      <li><b>Google account info</b> (email, name, profile photo URL, account ID): only if you tap “Sign in with Google”. Used for sign-in, backup and sync, and credits.</li>
+      <li><b>Backup data</b> (subjects, units, notes, checks, stars, study history, settings): stored on our server only when a signed-in user turns on backup or taps “Back up now”, so you can restore it on another device.</li>
+      <li><b>AI requests</b>: when you use Genie (AI), the notes you choose are sent to an AI model to create quizzes or summaries. Results are stored on your device (and in your backup, if on). We do not keep the request content.</li>
+      <li><b>Purchases</b>: Genie Plus and credits are sold only through Google Play / App Store. We never receive card details; we receive only the store’s purchase token, product ID and time to verify the purchase.</li>
+    </ul>
+
+    <h2>2. Retention and deletion</h2>
+    <ul>
+      <li>Notes on your device are deleted when you uninstall the app.</li>
+      <li>Account, backup and credit data are kept until you ask us to delete them, and deleted within 30 days of the request. Backups of accounts inactive for over a year may be deleted.</li>
+      <li>Purchase records are kept for 5 years as required by Korean e-commerce law.</li>
+      <li>To request deletion, email us from (or mentioning) your Google account email.</li>
+    </ul>
+
+    <h2>3. Processors and transfer abroad</h2>
+    <ul>
+      <li><b>Google LLC</b> (Firebase Auth, Cloud Functions, Firestore, Google Cloud Vertex AI): sign-in, backup, credits and AI calls. Servers default to Seoul (asia-northeast3); AI calls may be processed in other Google Cloud regions.</li>
+      <li><b>Anthropic PBC</b> (Claude models via Google Cloud Vertex AI): Genie quizzes and summaries. Requests are not used for model training.</li>
+      <li><b>Google Play · Apple</b>: in-app payments.</li>
+    </ul>
+
+    <h2>4. Sharing</h2>
+    <p>We do not sell personal information or share it beyond the processors above. We do not use advertising IDs or ad tracking.</p>
+
+    <h2>5. Children</h2>
+    <p>Users under 14 can use the app on-device without signing in. Signing in, backup and purchases by users under 14 require a parent’s or guardian’s consent, and guardians may request access or deletion at any time.</p>
+
+    <h2>6. Your rights</h2>
+    <p>You can ask to access, correct, delete or stop processing of your data at any time, and you can sign out or turn off backup in the app’s “Me” tab.</p>
+
+    <h2>7. Security</h2>
+    <p>All traffic is encrypted (HTTPS), and backups are stored per account so only the signed-in owner can read or write them.</p>
+
+    <h2>8. Contact</h2>
     <p>SoSoLab · <a href="mailto:mycrewdeveloper@gmail.com">mycrewdeveloper@gmail.com</a></p>
+
+    <h2>9. Changes</h2>
+    <p>We will announce changes on this page and in the app at least 7 days before they take effect.</p>
   </section>
   <footer>© SoSoLab</footer>
 </main>
