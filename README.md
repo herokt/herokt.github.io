@@ -13,6 +13,7 @@ Herokt Developer Page
 | `footballcrew/` | Football Crew | 이 저장소 (2026-11-26 Firebase Hosting 에서 옮김) |
 | `harugrim/` | 하루그림 | 이 저장소 (2026-11-26 Firebase Hosting 에서 옮김) |
 | `slidemates/` | 다같이 미끄럼 | 이 저장소 |
+| `closetlane/` | 입을거리 | 이 저장소 |
 | `zonber/` | ZONBER | 지원 페이지 = zonber 저장소 `node scripts/make_support_page.mjs` 가 만든다 |
 
 딥 링크(`/join`, `/match`, `/get`), 앱 내려받기 페이지(`/app`), 관리자 페이지(`/secret_admin`)는 각 앱의 Firebase Hosting 에 남아 있다.
