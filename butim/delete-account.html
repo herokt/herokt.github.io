@@ -33,7 +33,7 @@
   <section id="ko" lang="ko">
     <h1>붙임 계정 삭제</h1>
     <p class="sub">앱: 붙임 (Stickit) · 개발자: 소소랩</p>
-    <p>계정은 프리미엄 ‘여러 기기 동기화’를 켤 때 Google 또는 Apple로 로그인하면 만들어집니다. 로그인한 적이 없다면 서버에 저장된 정보가 없으므로 지울 계정도 없습니다.</p>
+    <p>계정은 프리미엄 ‘여러 기기 동기화’를 켜거나 구매한 프리미엄을 다른 기기에서 쓰려고 Google 또는 Apple로 로그인하면 만들어집니다. 로그인한 적이 없다면 서버에 메모나 계정 정보가 없으므로 지울 계정도 없습니다. 사용 통계를 켜 두었다면 메모 글이 없는 익명 사용 요약만 서버에 있고, 앱 설정 &gt; 정보 &gt; ‘사용 통계 보내기’를 끄면 지워집니다.</p>
 
     <h2>앱에서 지우기</h2>
     <ol>
@@ -49,13 +49,15 @@
     <ul>
       <li>로그인 계정 정보: 이메일 주소, 이름, 프로필 사진 주소, 로그인 방식, 이용자 식별자</li>
       <li>서버에 동기화된 메모 전부: 글·서식·체크리스트, 꾸미기(테마·글꼴·색 등), 보드 위치·크기, 알림 시각, 보드 목록</li>
+      <li>동기화 정보와 사용 요약: 기기 종류, 앱 버전, 언어, 메모·보드 개수, 마지막 사용·동기화 시각 등</li>
     </ul>
     <p>앱에서 지우면 서버의 메모를 먼저 지운 뒤 계정을 바로 지웁니다. 서비스 제공자(Google Firebase)의 백업에서는 그 제공자의 정책에 따라 지워집니다.</p>
 
     <h2>남는 정보</h2>
     <ul>
       <li>이 기기의 메모는 로그인하지 않은 상태로 기기에 남습니다(서버로 보내지 않음). 필요 없으면 앱에서 지우거나 앱을 삭제하세요.</li>
-      <li>프리미엄 구매 기록은 Google Play·App Store 계정에 남으며, 운영자가 지울 수 없습니다. 계정을 지워도 프리미엄은 그대로 쓸 수 있습니다.</li>
+      <li><strong>구매 확인 기록:</strong> 로그인한 상태에서 프리미엄을 계정에 연결했다면 이용자 식별자, 프리미엄 여부, 스토어 종류, 구매를 구분하는 값(주문·거래 번호 등), 연결·변경 시각, 환불·취소 여부가 서버에 남습니다. 구매 하나를 계정 하나에만 연결하고 환불을 반영하기 위해 프리미엄을 제공하는 동안 보관하며, 이메일·이름 등 지워진 계정 정보와는 이어지지 않습니다. 이 기록도 지우기를 원하면 위 이메일로 요청해 주세요.</li>
+      <li>Google Play·App Store 계정에 있는 구매 기록은 운영자가 지울 수 없습니다. 계정을 지워도 구매한 스토어 계정을 쓰는 기기에서는 프리미엄을 그대로 쓸 수 있습니다.</li>
     </ul>
     <p>계정을 지우지 않고 메모 일부만 지우려면, 로그인한 상태에서 앱에서 메모를 지우면 됩니다. 지운 메모는 30일 뒤 서버에서도 지워집니다.</p>
     <p><a href="privacy.html#ko">개인정보처리방침</a></p>
@@ -64,7 +66,7 @@
   <section id="en" lang="en">
     <h1>Delete your Stickit account</h1>
     <p class="sub">App: Stickit (붙임) · Developer: SoSoLab</p>
-    <p>An account is created only when you sign in with Google or Apple to turn on Premium sync. If you have never signed in, nothing is stored on our servers and there is no account to delete.</p>
+    <p>An account is created only when you sign in with Google or Apple to turn on Premium sync or to use your Premium purchase on other devices. If you have never signed in, we have no notes or account information on our servers and there is no account to delete. If usage statistics are on, only an anonymous usage summary (never note text) is on our server; turning off Settings &gt; About &gt; Send usage statistics deletes it.</p>
 
     <h2>Delete in the app</h2>
     <ol>
@@ -80,13 +82,15 @@
     <ul>
       <li>Account information: email address, name, profile photo URL, sign-in method and user identifier</li>
       <li>All notes synced to the server: text, formatting and checklists, styling (theme, font, color and so on), board position and size, reminder times, and your board list</li>
+      <li>Sync information and usage summary: device type, app version, language, number of notes and boards, last use and sync times, and so on</li>
     </ul>
     <p>Deleting in the app removes your server notes first, then your account, right away. Copies in our service provider's (Google Firebase) backups are removed under that provider's policies.</p>
 
     <h2>What is kept</h2>
     <ul>
       <li>Notes on that device stay on the device as signed-out notes (never sent to the server). Delete them in the app, or uninstall the app, if you don't need them.</li>
-      <li>Your Premium purchase record stays with your Google Play or App Store account, which we cannot delete. You keep Premium after deleting your account.</li>
+      <li><strong>Purchase verification record:</strong> if Premium was linked to your account while you were signed in, our server keeps the user identifier, whether Premium is on, store type, values that identify the purchase (such as the order or transaction ID), when it was linked or changed, and whether it was refunded or revoked. We keep it for as long as we provide Premium, to link each purchase to only one account and to apply refunds. It is no longer connected to your email, name or other deleted account information. To have it deleted too, email us at the address above.</li>
+      <li>We cannot delete the purchase record in your Google Play or App Store account. After deleting your account you keep Premium on devices that use the store account you bought it with.</li>
     </ul>
     <p>To delete only some notes without deleting your account, delete them in the app while signed in. Deleted notes are removed from the server after 30 days.</p>
     <p><a href="privacy.html#en">Privacy Policy</a></p>
@@ -95,7 +99,7 @@
   <section id="ja" lang="ja">
     <h1>ペタッと アカウントの削除</h1>
     <p class="sub">アプリ:ペタッと (Stickit) · 開発者:SoSoLab</p>
-    <p>アカウントは、プレミアムの「複数端末の同期」をオンにして Google または Apple でログインしたときだけ作られます。ログインしたことがなければ、サーバーに保存された情報はなく、削除するアカウントもありません。</p>
+    <p>アカウントは、プレミアムの「複数端末の同期」をオンにするとき、または購入したプレミアムをほかの端末で使うときに、Google または Apple でログインした場合だけ作られます。ログインしたことがなければ、サーバーにメモやアカウント情報はなく、削除するアカウントもありません。利用統計をオンにしている場合は、メモの本文を含まない匿名の利用概要だけがサーバーにあり、設定 &gt; 情報 &gt;「利用統計を送信」をオフにすると削除されます。</p>
 
     <h2>アプリで削除する</h2>
     <ol>
@@ -111,13 +115,15 @@
     <ul>
       <li>ログインアカウント情報:メールアドレス、名前、プロフィール写真のアドレス、ログイン方法、利用者識別子</li>
       <li>サーバーに同期されたメモすべて:本文・書式・チェックリスト、装飾(テーマ・フォント・色など)、ボード上の位置・大きさ、リマインダーの時刻、ボードの一覧</li>
+      <li>同期情報と利用概要:端末の種類、アプリのバージョン、言語、メモ・ボードの数、最終利用・同期日時など</li>
     </ul>
     <p>アプリで削除すると、サーバーのメモを先に消してからアカウントをすぐに削除します。サービス提供者(Google Firebase)のバックアップからは、その提供者のポリシーに従って削除されます。</p>
 
     <h2>残る情報</h2>
     <ul>
       <li>その端末のメモは、ログインしていない状態で端末に残ります(サーバーには送りません)。不要ならアプリで削除するか、アプリを削除してください。</li>
-      <li>プレミアムの購入記録は Google Play・App Store のアカウントに残り、運営者は削除できません。アカウントを削除してもプレミアムはそのまま使えます。</li>
+      <li><strong>購入確認の記録:</strong>ログインした状態でプレミアムをアカウントに連携した場合、利用者識別子、プレミアムの有無、ストアの種類、購入を識別する値(注文番号・取引番号など)、連携・変更日時、返金・取り消しの有無がサーバーに残ります。1つの購入を1つのアカウントだけに連携し、返金を反映するため、プレミアムを提供する間保管します。メールアドレスや名前など、削除されたアカウント情報とは結び付きません。この記録の削除も希望する場合は、上記のメールアドレスへご連絡ください。</li>
+      <li>Google Play・App Store のアカウントにある購入記録は、運営者は削除できません。アカウントを削除しても、購入に使ったストアアカウントの端末ではプレミアムをそのまま使えます。</li>
     </ul>
     <p>アカウントは残したまま一部のメモだけを削除したいときは、ログインした状態でアプリからメモを削除してください。削除したメモは30日後にサーバーからも削除されます。</p>
     <p><a href="privacy.html#en">Privacy Policy</a></p>
@@ -126,7 +132,7 @@
   <section id="zh" lang="zh-CN">
     <h1>删除贴贴账户</h1>
     <p class="sub">应用：贴贴 (Stickit) · 开发者：SoSoLab</p>
-    <p>只有在开启高级版“多设备同步”并用 Google 或 Apple 登录时才会创建账户。如果从未登录，服务器上没有你的任何信息，也就没有需要删除的账户。</p>
+    <p>只有在为了开启高级版“多设备同步”或在其他设备上使用已购买的高级版而用 Google 或 Apple 登录时，才会创建账户。如果从未登录，服务器上没有你的便签或账户信息，也就没有需要删除的账户。如果开启了使用统计，服务器上只有不含便签文字的匿名使用摘要；在设置 &gt; 关于中关闭“发送使用统计”后即会删除。</p>
 
     <h2>在应用中删除</h2>
     <ol>
@@ -142,13 +148,15 @@
     <ul>
       <li>登录账户信息：邮箱地址、姓名、头像地址、登录方式、用户标识符</li>
       <li>同步到服务器的全部便签：文字、格式、清单，装饰（主题、字体、颜色等），看板上的位置和大小，提醒时间，看板列表</li>
+      <li>同步信息和使用摘要：设备类型、应用版本、语言、便签和看板数量、最后使用和同步时间等</li>
     </ul>
     <p>在应用中删除时，会先删除服务器上的便签，然后立即删除账户。服务提供方（Google Firebase）备份中的副本将按其政策删除。</p>
 
     <h2>会保留的信息</h2>
     <ul>
       <li>该设备上的便签会以未登录状态保留在设备上（不会发送到服务器）。如不需要，可在应用中删除或卸载应用。</li>
-      <li>高级版购买记录保留在你的 Google Play 或 App Store 账户中，我们无法删除。删除账户后仍可继续使用高级版。</li>
+      <li><strong>购买验证记录：</strong>如果你在登录状态下将高级版关联到账户，服务器会保留用户标识符、是否为高级版、商店类型、用于识别购买的信息（订单号或交易号等）、关联和变更时间，以及是否退款或撤销。为了让一次购买只关联一个账户并处理退款，我们会在提供高级版期间保留该记录。它不再与邮箱、姓名等已删除的账户信息相关联。如需一并删除，请发送邮件至上述邮箱。</li>
+      <li>你的 Google Play 或 App Store 账户中的购买记录，我们无法删除。删除账户后，在使用购买时所用商店账户的设备上仍可继续使用高级版。</li>
     </ul>
     <p>如果只想删除部分便签而保留账户，请在登录状态下在应用中删除这些便签。删除的便签会在 30 天后从服务器上删除。</p>
     <p><a href="privacy.html#en">Privacy Policy</a></p>
