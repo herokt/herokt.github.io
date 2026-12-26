@@ -14,8 +14,8 @@
 
 <section id="ko">
 <h1>개인정보처리방침</h1>
-<p class="meta">시행일: 2026년 12월 25일</p>
-<p><strong>바뀌는 점:</strong> 1.3.0 다음 버전부터 들어가는 사용 통계(Google Analytics)와 끄는 방법을 더했습니다. <a href="privacy-2026-12-24.html#ko">이전 방침</a>도 볼 수 있습니다.</p>
+<p class="meta">시행일: 2026년 12월 26일</p>
+<p><strong>바뀌는 점:</strong> 1.3.0 다음 버전부터 들어가는 AI 기능(착장 완성, 셀카로 옷 등록, 룩에서 옷 담기)과 네이버 로그인에서 보내는 정보를 더했습니다. <a href="privacy-2026-12-25-2.html#ko">이전 방침</a>도 볼 수 있습니다.</p>
 
 <p>소소랩(이하 "운영자")은 입을거리(Closet Lane) 앱(이하 "앱")을 쓰는 분의 개인정보를 소중히 다루며, 「개인정보 보호법」 등 관련 법령을 지킵니다. 앱에는 결제가 없고, 로그인은 선택입니다. 로그인하지 않아도 모든 기능을 쓸 수 있습니다. 운영자의 서버는 AI 기능을 쓰거나 로그인할 때만 거치며, 받은 사진과 옷 목록은 AI의 답을 만드는 데만 쓰고 저장하지 않습니다. 서버에 남는 기록은 2번과 6번에 적었습니다. 앱은 무료이며 Android 앱에서 Google AdMob 광고를 보여 줍니다. AI 기능을 쓰지 않으면 옷 사진과 기록은 기기 밖으로 나가지 않습니다.</p>
 
@@ -25,7 +25,7 @@
 <li>옷 사진, 코디 그림</li>
 <li>옷 정보(종류, 색, 이름, 계절, 브랜드, 가격, 산 날, 메모)</li>
 <li>입은 날의 기록과 그날의 기온</li>
-<li>내 몸 정보(성별, 태어난 해, 키, 체형). 적지 않아도 되며, 마네킹을 맞추는 데만 쓰고 AI 기능에도 보내지 않습니다.</li>
+<li>내 몸 정보(성별, 태어난 해, 키, 체형). 적지 않아도 되며, 마네킹을 맞추는 데 씁니다. 성별만 AI 착장 완성에서 모델 성별로 쓰면 함께 보내며, 태어난 해, 키, 체형은 AI 기능에도 보내지 않습니다.</li>
 <li>앱 설정(고른 도시, 알림 시간 등)</li>
 </ul>
 <p>사진의 배경을 지우고 옷 종류를 제안하는 처리도 기기 안에서 합니다.</p>
@@ -37,13 +37,15 @@
 <tr><td>기기 정보(제조사, 모델, OS 버전), 앱 이름과 버전, 기기 또는 설치 식별자, 처리 시간, 사진의 형식과 크기, 기능 사용과 오류 코드. <strong>사진 자체는 보내지 않습니다.</strong></td><td>Android에서 배경 제거와 종류 제안을 쓸 때</td><td>Google LLC (ML Kit)</td><td>ML Kit의 진단과 사용 분석</td></tr>
 <tr><td>광고 ID 등 기기 식별자, IP 주소와 그로 짐작한 대략적인 위치, 앱과 광고를 쓴 기록(노출, 누름), 진단 정보. <strong>옷 사진과 옷 정보는 보내지 않습니다.</strong></td><td>Android에서 앱 첫 화면에 광고를 보여 줄 때(옷을 5벌 이상 등록한 뒤)</td><td>Google LLC (AdMob)</td><td>광고 표시, 맞춤 광고, 성과 측정, 부정 이용 방지</td></tr>
 <tr><td>사용 통계: 앱 설치·실행·사용 시간, 옷 등록·코디 저장·착용 기록·AI 기능·로그인을 썼다는 기록과 로그인 방법, 기기 종류·운영체제·앱 버전, IP 주소로 짐작한 대략적인 지역, 앱을 설치할 때 만들어지는 임의의 번호. <strong>사진, 옷 이름과 정보, 메모, 몸 정보, 이름과 이메일은 보내지 않습니다.</strong></td><td>앱을 쓰는 동안(1.3.0 다음 버전부터, 사용 통계를 끄지 않은 경우). 유럽에서는 처음 켰을 때 동의한 경우에만</td><td>Google LLC (Google Analytics for Firebase)</td><td>어떤 기능을 얼마나 쓰는지 보고 앱 고치기</td></tr>
-<tr><td>옷 목록(옷 번호, 종류, 색, 무늬, 따뜻함 단계, 마지막으로 입은 뒤 지난 날 수, 옷 이름), 오늘 날씨(기온, 체감 온도, 최저·최고 기온, 강수 확률), 이용자가 적은 오늘의 상황. <strong>사진은 보내지 않습니다.</strong></td><td>AI 코디 추천을 쓸 때</td><td rowspan="4">운영자 서버(Google Firebase Cloud Functions, 서울 리전)를 거쳐 Google LLC의 Gemini(Vertex AI)</td><td>옷장에서 오늘 입을 코디를 골라 이유와 함께 보여 주기</td></tr>
+<tr><td>옷 목록(옷 번호, 종류, 색, 무늬, 따뜻함 단계, 마지막으로 입은 뒤 지난 날 수, 옷 이름), 오늘 날씨(기온, 체감 온도, 최저·최고 기온, 강수 확률), 이용자가 적은 오늘의 상황. <strong>사진은 보내지 않습니다.</strong></td><td>AI 코디 추천을 쓸 때</td><td rowspan="6">운영자 서버(Google Firebase Cloud Functions, 서울 리전)를 거쳐 Google LLC의 Gemini(Vertex AI)</td><td>옷장에서 오늘 입을 코디를 골라 이유와 함께 보여 주기</td></tr>
 <tr><td>등록하려고 찍거나 고른 옷 사진(잘라 낸 부분), 또는 옷장에서 고른 옷 사진과 옷 종류, 색, 사진 속 자리, 바꾸려고 고른 소매 길이나 바지통. <strong>배경을 지우기 전의 사진을 보내므로 옷을 입은 사람이나 배경이 함께 나올 수 있습니다.</strong></td><td>AI로 옷을 등록하거나 사진을 다듬을 때</td><td>사진에서 옷 찾기, 옷 사진을 흰 배경의 상품 사진처럼 다시 만들기, 고른 소매 길이나 바지통으로 바꾸기</td></tr>
 <tr><td>이용자가 고른 본인 사진(얼굴과 몸이 나올 수 있음)</td><td>내 사진에 입혀 보기(AI 가상 착용)에서 사진을 고른 직후</td><td>입혀 볼 수 있는 사진인지 AI로 미리 확인하기. 사람 수, 18세 미만으로 보이는 사람이 있는지, 몸이 보이는 범위, 방향과 자세, 가림과 흐림을 봅니다.</td></tr>
 <tr><td>위의 본인 사진과 고른 옷 사진(최대 4장)</td><td>내 사진에 입혀 보기를 실행할 때</td><td>고른 옷을 입은 모습의 사진 만들기</td></tr>
-<tr><td>익명 사용자 번호(앱이 처음 AI를 쓸 때 만드는 무작위 번호), 날짜별로 쓴 크레딧과 옷 찾기·사진 확인 횟수, 앱 무결성 확인 정보(Android는 Play Integrity, iOS는 App Attest)</td><td>AI 기능을 쓸 때</td><td>Google LLC (Firebase Authentication, Cloud Firestore, App Check)</td><td>하루 사용 한도 적용, 부정 이용 방지</td></tr>
-<tr><td>고른 로그인 서비스가 주는 회원 번호와 이름(카카오는 동의한 경우 별명). Google은 이메일과 프로필 사진 주소, Apple은 이메일(가리기를 고르면 가린 주소)도 받습니다. 카카오는 로그인을 확인하려고 카카오가 준 접근 토큰을 운영자 서버로 보내며 저장하지 않습니다.</td><td>이용자가 로그인할 때(선택)</td><td>Google LLC (Firebase Authentication). 카카오 로그인은 운영자 서버(서울 리전)를 거칩니다.</td><td>로그인한 계정 확인과 표시, 여러 기기에서 같은 AI 크레딧 쓰기</td></tr>
-<tr><td>서버 작동 기록: 익명 사용자 번호(카카오로 로그인했으면 카카오 회원 번호가 든 번호), 쓴 기능과 성공·오류 여부, 옷과 추천의 수, 옷 종류, 결과의 크기, 사진 확인 결과 가운데 사람 수. <strong>사진, 18세 미만으로 보이는지, 옷 이름, 적은 상황은 남기지 않습니다.</strong></td><td>AI 기능을 쓸 때</td><td>Google LLC (Google Cloud Logging)</td><td>오류 확인, 부정 이용 방지</td></tr>
+<tr><td>고른 옷 사진(최대 6장)과 옷 종류, 모델 성별(고른 경우. 내 몸 정보에 성별을 적었으면 미리 골라져 있으며 바꿀 수 있습니다)</td><td>AI 착장 완성을 실행할 때(1.3.0 다음 버전부터)</td><td>고른 옷을 입은 가상 모델의 사진 만들기</td></tr>
+<tr><td>고른 셀카나 룩 사진 전체와, 그 사진에서 찾은 옷의 종류, 색, 자리. 셀카로 등록할 때는 견줄 내 옷장 옷의 작은 사진(최대 24장)도 보냅니다. <strong>사진 속 사람의 얼굴과 몸, 배경이 함께 나갑니다.</strong></td><td>셀카로 옷을 등록하거나 룩에서 옷을 담을 때(1.3.0 다음 버전부터)</td><td>사진에서 옷 찾기, 옷장에 이미 있는 옷인지 견주기. 얼굴로 누구인지 알아보는 데 쓰지 않습니다.</td></tr>
+<tr><td>익명 사용자 번호(앱이 처음 AI를 쓸 때 만드는 무작위 번호), 날짜별로 쓴 크레딧과 옷 찾기·사진 확인·옷장 비교 횟수, 앱 무결성 확인 정보(Android는 Play Integrity, iOS는 App Attest)</td><td>AI 기능을 쓸 때</td><td>Google LLC (Firebase Authentication, Cloud Firestore, App Check)</td><td>하루 사용 한도 적용, 부정 이용 방지</td></tr>
+<tr><td>고른 로그인 서비스가 주는 회원 번호와 이름(카카오와 네이버는 동의한 경우 별명). Google은 이메일과 프로필 사진 주소, Apple은 이메일(가리기를 고르면 가린 주소)도 받습니다. 카카오와 네이버는 로그인을 확인하려고 그 서비스가 준 접근 토큰을 운영자 서버로 보내며 저장하지 않습니다.</td><td>이용자가 로그인할 때(선택)</td><td>Google LLC (Firebase Authentication). 카카오와 네이버 로그인은 운영자 서버(서울 리전)를 거칩니다.</td><td>로그인한 계정 확인과 표시, 여러 기기에서 같은 AI 크레딧 쓰기</td></tr>
+<tr><td>서버 작동 기록: 익명 사용자 번호(카카오나 네이버로 로그인했으면 그 서비스의 회원 번호가 든 번호), 쓴 기능과 성공·오류 여부, 처리 시간, 옷과 추천의 수, 옷 종류, 결과의 크기, 사진 확인 결과 가운데 사람 수. <strong>사진, 18세 미만으로 보이는지, 옷 이름, 적은 상황은 남기지 않습니다.</strong></td><td>AI 기능을 쓸 때</td><td>Google LLC (Google Cloud Logging)</td><td>오류 확인, 부정 이용 방지</td></tr>
 </table></div>
 <ul>
 <li>위치 권한은 '현재 위치'를 고를 때만 요청합니다. 정확한 위치와 백그라운드 위치는 쓰지 않으며, 좌표를 앱에 저장하지 않습니다. 허용하지 않아도 도시를 골라 쓸 수 있습니다.</li>
@@ -52,8 +54,8 @@
 <li>AI 기능은 처음 쓸 때 보내는 내용을 알리고 동의를 받은 뒤에만 동작합니다. 쓰지 않으면 위 AI 항목은 보내지 않습니다.</li>
 <li>AI 기능으로 보낸 사진과 옷 목록은 답을 만든 뒤 운영자 서버에 남기지 않습니다. 옷을 등록할 때 AI를 쓰지 않고 사진 그대로 저장할 수도 있으며, 이때는 사진을 보내지 않습니다. Google은 Vertex AI로 받은 데이터를 AI 모델 학습에 쓰지 않습니다(<a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Cloud 데이터 거버넌스</a>).</li>
 <li>사진 확인에서 18세 미만으로 보이는 사람이 있다고 나오면 그 사진은 입혀 보기에 쓸 수 없습니다.</li>
-<li>입혀 본 결과 사진은 서버와 앱에 저장하지 않으며, 이용자가 공유를 눌러 직접 저장할 수 있습니다. 다른 사람의 사진은 그 사람의 동의 없이 쓰지 마세요.</li>
-<li>로그인하면 AI 사용 기록이 그 계정의 번호로 남습니다. 옷 사진과 기록은 로그인해도 서버에 올리지 않습니다. 로그인 화면은 고른 서비스(Google, Apple, 카카오)가 보여 주며, 비밀번호는 앱과 운영자에게 전달되지 않습니다.</li>
+<li>입혀 본 결과 사진은 서버와 앱에 저장하지 않으며, 이용자가 공유를 눌러 직접 저장할 수 있습니다. AI 착장 완성으로 만든 사진은 서버에 저장하지 않고, 코디와 함께 이용자의 기기에 저장합니다. 다른 사람의 사진은 그 사람의 동의 없이 쓰지 마세요.</li>
+<li>로그인하면 AI 사용 기록이 그 계정의 번호로 남습니다. 옷 사진과 기록은 로그인해도 서버에 올리지 않습니다. 로그인 화면은 고른 서비스(Google, Apple, 카카오, 네이버)가 보여 주며, 비밀번호는 앱과 운영자에게 전달되지 않습니다.</li>
 <li>로그인하지 않으면 이름과 이메일을 받지 않습니다. 전화번호와 연락처 목록은 수집하지 않습니다. 운영자가 따로 넣은 오류 수집 도구도 없습니다.</li>
 <li>사용 통계는 앱의 설정 &gt; 사용 통계 보내기에서 언제든 끌 수 있고, 꺼도 모든 기능을 쓸 수 있습니다. 사용 통계에는 광고 ID를 함께 모으지 않으며, 광고 맞춤에 쓰지 않습니다.</li>
 </ul>
@@ -85,7 +87,7 @@
 <h2>6. 보유 및 파기</h2>
 <ul>
 <li>기기에 저장한 정보는 이용자가 지울 때까지 남습니다. 옷을 지우면 휴지통에 30일 동안 있다가 완전히 지워집니다.</li>
-<li>AI 기능의 날짜별 사용 기록(쓴 크레딧, 옷 찾기·사진 확인 횟수)과 서버 작동 기록은 30일 동안 두었다가 자동으로 지웁니다. 로그인하지 않은 익명 사용자 번호는 이름이나 연락처와 연결되지 않은 채 Firebase Authentication에 남습니다. 앱을 지우거나 앱 데이터를 지우면 그 번호는 다시 쓰이지 않습니다.</li>
+<li>AI 기능의 날짜별 사용 기록(쓴 크레딧, 옷 찾기·사진 확인·옷장 비교 횟수)과 서버 작동 기록은 30일 동안 두었다가 자동으로 지웁니다. 로그인하지 않은 익명 사용자 번호는 이름이나 연락처와 연결되지 않은 채 Firebase Authentication에 남습니다. 앱을 지우거나 앱 데이터를 지우면 그 번호는 다시 쓰이지 않습니다.</li>
 <li>사용 통계 가운데 설치별 기록은 Google Analytics에 최대 14개월 동안 두었다가 자동으로 지우며, 누구인지 알 수 없는 합계는 더 오래 남을 수 있습니다.</li>
 <li>로그인 정보는 계정을 삭제할 때까지 둡니다. 앱의 설정 &gt; 계정 &gt; 계정 삭제를 누르면 로그인 정보와 날짜별 AI 사용 기록을 바로 지웁니다. 서버 작동 기록은 30일 안에 지워집니다. 앱을 이미 지웠다면 아래 연락처로 삭제를 요청할 수 있습니다.</li>
 <li>앱의 설정 &gt; 모든 데이터 지우기로 한 번에 지울 수 있고, 앱을 지우면 기기의 앱 데이터도 함께 지워집니다.</li>
@@ -113,8 +115,8 @@
 
 <section id="en" lang="en">
 <h1>Privacy Policy</h1>
-<p class="meta">Effective: December 25, 2026</p>
-<p><strong>What changes:</strong> we added usage statistics (Google Analytics), included in versions after 1.3.0, and how to turn them off. You can also read the <a href="privacy-2026-12-24.html#en">previous policy</a>.</p>
+<p class="meta">Effective: December 26, 2026</p>
+<p><strong>What changes:</strong> we added what is sent by the AI features (AI look, adding items from a selfie, collecting items from a saved look) and Naver sign-in that come with versions after 1.3.0. You can also read the <a href="privacy-2026-12-25-2.html#en">previous policy</a>.</p>
 
 <p>SoSoLab ("we") makes the Closet Lane app ("the app"). The app has no purchases, and signing in is optional: every feature works without it. Our server is used only when you use AI features or sign in, and the photos and item list it receives are used only to make the AI's answer and are not stored. Sections 2 and 6 describe the records our server does keep. The app is free and shows Google AdMob ads on Android. If you do not use AI features, your clothing photos and records never leave your device.</p>
 
@@ -124,7 +126,7 @@
 <li>Clothing photos and outfit pictures</li>
 <li>Item details (type, color, name, season, brand, price, purchase date, notes)</li>
 <li>What you wore each day and that day's temperature</li>
-<li>Your body information (gender, birth year, height, build). It is optional, used only to match the mannequin, and never sent, not even to AI features.</li>
+<li>Your body information (gender, birth year, height, build). It is optional and used to match the mannequin. Only gender is sent, when it is used as the model's gender for an AI look; birth year, height and build are never sent, not even to AI features.</li>
 <li>App settings, such as your chosen city and reminder time</li>
 </ul>
 <p>Removing photo backgrounds and suggesting the clothing type also happen on your device.</p>
@@ -136,13 +138,15 @@
 <tr><td>Device information (manufacturer, model, OS version), app name and version, device or installation identifiers, processing time, image format and size, feature events and error codes. <strong>The photos themselves are not sent.</strong></td><td>On Android, when background removal and type suggestions run</td><td>Google LLC (ML Kit)</td><td>ML Kit diagnostics and usage analytics</td></tr>
 <tr><td>Device identifiers such as the advertising ID, IP address and the approximate location inferred from it, app and ad interactions (views, taps), and diagnostics. <strong>Clothing photos and item details are not sent.</strong></td><td>On Android, when ads appear on the main screen (after you have added 5 or more items)</td><td>Google LLC (AdMob)</td><td>Showing and personalizing ads, measuring them, preventing fraud</td></tr>
 <tr><td>Usage statistics: app installs, launches and time in use; records that you added an item, saved or wore an outfit, used an AI feature or signed in, and the sign-in method; device type, operating system and app version; approximate region inferred from your IP address; and a random number created when the app is installed. <strong>Photos, item names and details, notes, body information, names and email addresses are not sent.</strong></td><td>While you use the app (versions after 1.3.0, unless you turn usage statistics off). In Europe, only if you agree when you first open the app</td><td>Google LLC (Google Analytics for Firebase)</td><td>Seeing which features are used and how often, to improve the app</td></tr>
-<tr><td>Your item list (item number, type, color, pattern, warmth level, days since last worn, item name), today's weather (temperature, feels-like, low and high, chance of rain) and the situation you type. <strong>No photos are sent.</strong></td><td>When you use AI outfit picks</td><td rowspan="4">Through our server (Google Firebase Cloud Functions, Seoul region) to Google LLC's Gemini (Vertex AI)</td><td>Picking today's outfits from your closet, with reasons</td></tr>
+<tr><td>Your item list (item number, type, color, pattern, warmth level, days since last worn, item name), today's weather (temperature, feels-like, low and high, chance of rain) and the situation you type. <strong>No photos are sent.</strong></td><td>When you use AI outfit picks</td><td rowspan="6">Through our server (Google Firebase Cloud Functions, Seoul region) to Google LLC's Gemini (Vertex AI)</td><td>Picking today's outfits from your closet, with reasons</td></tr>
 <tr><td>The item photo you take or choose when adding items (the cropped part), or an item photo you choose from your closet, with the item's type, color and position in the photo, and the sleeve length or leg shape you pick to change it to. <strong>The photo is sent before its background is removed, so a person wearing the item or the surroundings may be visible.</strong></td><td>When you add items with AI or touch up a photo</td><td>Finding the items in the photo and remaking them as clean product-style photos, and changing them to the sleeve length or leg shape you pick</td></tr>
 <tr><td>The photo of yourself you choose (may show your face and body)</td><td>Right after you choose a photo in try on my photo (AI try-on)</td><td>Checking with AI whether the photo is suitable: the number of people, whether anyone looks younger than 18, how much of the body is visible, direction and pose, and whether it is covered or blurry</td></tr>
 <tr><td>The photo of yourself above and the item photos you choose (up to 4)</td><td>When you run try on my photo</td><td>Making a photo of you wearing the chosen items</td></tr>
-<tr><td>An anonymous user number (a random number created the first time the app uses AI), the credits used and the number of item searches and photo checks each day, and app integrity information (Play Integrity on Android, App Attest on iOS)</td><td>When you use AI features</td><td>Google LLC (Firebase Authentication, Cloud Firestore, App Check)</td><td>Enforcing daily limits, preventing abuse</td></tr>
-<tr><td>Your member number and name from the sign-in service you choose (for Kakao, your nickname if you agree). Google also shares your email and profile photo address, and Apple shares your email, or a hidden address if you choose to hide it. For Kakao, the access token issued by Kakao is sent to our server to verify the sign-in and is not stored.</td><td>When you sign in (optional)</td><td>Google LLC (Firebase Authentication). Kakao sign-in goes through our server (Seoul region).</td><td>Verifying and showing the signed-in account, sharing the same AI credits across your devices</td></tr>
-<tr><td>Server logs: the anonymous user number (if you signed in with Kakao, a number containing your Kakao member number), the feature used and whether it succeeded or failed, the number of items and picks, item type, result size, and, from the photo check, the number of people. <strong>Photos, whether anyone looks younger than 18, item names and the situation you type are not logged.</strong></td><td>When you use AI features</td><td>Google LLC (Google Cloud Logging)</td><td>Finding errors, preventing abuse</td></tr>
+<tr><td>The photos of the items you picked (up to 6) and their types, and the model's gender if one is chosen (if you entered your gender in body information, it is preselected and you can change it)</td><td>When you make an AI look (versions after 1.3.0)</td><td>Making a photo of a virtual model wearing the chosen items</td></tr>
+<tr><td>The whole selfie or look photo you choose, and the type, color and position of the items found in it. When you add items from a selfie, small photos of up to 24 of your closet items are also sent to compare. <strong>The face and body of anyone in the photo, and the surroundings, are included.</strong></td><td>When you add items from a selfie or collect items from a saved look (versions after 1.3.0)</td><td>Finding the items in the photo and checking whether they are already in your closet. It is not used to identify anyone by their face.</td></tr>
+<tr><td>An anonymous user number (a random number created the first time the app uses AI), the credits used and the number of item searches, photo checks and closet comparisons each day, and app integrity information (Play Integrity on Android, App Attest on iOS)</td><td>When you use AI features</td><td>Google LLC (Firebase Authentication, Cloud Firestore, App Check)</td><td>Enforcing daily limits, preventing abuse</td></tr>
+<tr><td>Your member number and name from the sign-in service you choose (for Kakao and Naver, your nickname if you agree). Google also shares your email and profile photo address, and Apple shares your email, or a hidden address if you choose to hide it. For Kakao and Naver, the access token issued by that service is sent to our server to verify the sign-in and is not stored.</td><td>When you sign in (optional)</td><td>Google LLC (Firebase Authentication). Kakao and Naver sign-in go through our server (Seoul region).</td><td>Verifying and showing the signed-in account, sharing the same AI credits across your devices</td></tr>
+<tr><td>Server logs: the anonymous user number (if you signed in with Kakao or Naver, a number containing your member number there), the feature used and whether it succeeded or failed, processing time, the number of items and picks, item type, result size, and, from the photo check, the number of people. <strong>Photos, whether anyone looks younger than 18, item names and the situation you type are not logged.</strong></td><td>When you use AI features</td><td>Google LLC (Google Cloud Logging)</td><td>Finding errors, preventing abuse</td></tr>
 </table></div>
 <ul>
 <li>Location permission is requested only if you pick "Current location". We do not use precise or background location, and the app does not store coordinates. You can decline and pick a city instead.</li>
@@ -151,8 +155,8 @@
 <li>AI features work only after the app tells you what will be sent and you agree, the first time you use them. If you do not use them, none of the AI items above are sent.</li>
 <li>Photos and the item list sent to AI features are not kept on our server after the answer is made. You can also add items without AI and keep the photo as it is; the photo is then not sent. Google does not use data received through Vertex AI to train AI models (<a href="https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance">Google Cloud data governance</a>).</li>
 <li>If the photo check finds that anyone looks younger than 18, that photo cannot be used for try-on.</li>
-<li>Try-on results are not stored on the server or in the app; you can keep one by tapping Share. Do not use another person's photo without their consent.</li>
-<li>If you sign in, AI use records are kept under that account's number. Your clothing photos and records are not uploaded even when you sign in. The sign-in screen is shown by the service you choose (Google, Apple or Kakao), and your password is never passed to the app or to us.</li>
+<li>Try-on results are not stored on the server or in the app; you can keep one by tapping Share. AI look photos are not stored on the server; they are saved on your device with the outfit. Do not use another person's photo without their consent.</li>
+<li>If you sign in, AI use records are kept under that account's number. Your clothing photos and records are not uploaded even when you sign in. The sign-in screen is shown by the service you choose (Google, Apple, Kakao or Naver), and your password is never passed to the app or to us.</li>
 <li>We receive no name or email address unless you sign in. We do not collect phone numbers or contact lists, and we have not added any crash reporting tools of our own.</li>
 <li>You can turn usage statistics off anytime in the app under Settings &gt; Share usage statistics, and every feature still works. The advertising ID is not collected with these statistics, and they are not used to personalize ads.</li>
 </ul>
@@ -184,7 +188,7 @@
 <h2>6. Retention and deletion</h2>
 <ul>
 <li>Data on your device stays until you delete it. Deleted items remain in the trash for 30 days and are then removed for good.</li>
-<li>Daily AI use records (credits used, item searches and photo checks) and server logs are kept for 30 days and then deleted automatically. If you have not signed in, the anonymous user number stays in Firebase Authentication without being linked to any name or contact details. If you uninstall the app or clear its data, that number is never used again.</li>
+<li>Daily AI use records (credits used, item searches, photo checks and closet comparisons) and server logs are kept for 30 days and then deleted automatically. If you have not signed in, the anonymous user number stays in Firebase Authentication without being linked to any name or contact details. If you uninstall the app or clear its data, that number is never used again.</li>
 <li>Usage statistics tied to an installation are kept in Google Analytics for up to 14 months and then deleted automatically. Totals that do not identify anyone may be kept longer.</li>
 <li>Sign-in information is kept until you delete your account. Settings &gt; Account &gt; Delete account in the app deletes it and the daily AI use records right away. Server logs are deleted within 30 days. If you have already uninstalled the app, you can ask us to delete the account using the contact below.</li>
 <li>Settings &gt; Delete all data in the app removes everything at once. Uninstalling the app also removes its data from the device.</li>
