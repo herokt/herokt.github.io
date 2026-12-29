@@ -36,12 +36,12 @@
 
   <section id="ko" lang="ko">
     <h1>붙임 개인정보처리방침</h1>
-    <p class="date">시행일: 2026년 12월 30일 (이전: 2026년 11월 16일) — 바뀐 곳: 5의 「사용 요약」(로그인하지 않은 이용자도 익명 식별자로 보관)과 「앱 사용 기록」(위젯 수, 잠긴 꾸미기 미리보기, 프리미엄 안내를 본 것, 결제·복원의 결과), 6의 구매 확인 기록(프리미엄을 로그인 계정에 연결할 때 서버에 보관), 이에 맞춰 1·2·3·9의 설명</p>
+    <p class="date">시행일: 2027년 1월 6일 (이전: 2026년 12월 30일) — 바뀐 곳: 5의 「앱 오류 기록」(앱이 멈추거나 오류가 났을 때 Firebase Crashlytics로 오류 내용을 보냄), 이에 맞춰 1·3의 설명</p>
     <p>소소랩(이하 “운영자”)은 붙임 앱(영문명 Stickit, 일본어명 ペタッと, 중국어명 贴贴/貼貼, 이하 “앱”)을 운영하면서 이용자의 개인정보를 다음과 같이 처리합니다.</p>
 
     <h2>1. 메모</h2>
     <ul>
-      <li>로그인하지 않으면 앱에서 쓴 메모와 그 모양(색·테마·위치 등)은 <strong>이용자 기기에만</strong> 저장되며, 운영자나 다른 곳으로 전송되지 않습니다. 앱을 지우면 메모도 함께 지워집니다. 다만 사용 통계를 켜 두면 메모 글을 뺀 개수(메모 수, 꾸미기 종류별 개수 등)와 앱 사용 기록을 보냅니다(아래 5).</li>
+      <li>로그인하지 않으면 앱에서 쓴 메모와 그 모양(색·테마·위치 등)은 <strong>이용자 기기에만</strong> 저장되며, 운영자나 다른 곳으로 전송되지 않습니다. 앱을 지우면 메모도 함께 지워집니다. 다만 사용 통계를 켜 두면 메모 글을 뺀 개수(메모 수, 꾸미기 종류별 개수 등)와 앱 사용 기록, 앱 오류 기록을 보냅니다(아래 5).</li>
       <li>이용자가 직접 '공유'한 메모(글·이미지)는 이용자가 고른 앱으로만 전달되며, 운영자에게는 전송되지 않습니다.</li>
       <li>프리미엄 이용자가 '여러 기기 동기화'를 켜고 로그인한 경우에만 메모가 서버에 저장됩니다(아래 2).</li>
     </ul>
@@ -63,11 +63,12 @@
     </ul>
 
     <h2>3. 처리 위탁과 국외 이전</h2>
-    <p>로그인·동기화·프리미엄 연결·사용 통계를 위해 아래와 같이 개인정보를 맡기고, 그 과정에서 국외로 이전합니다.</p>
+    <p>로그인·동기화·프리미엄 연결·사용 통계·오류 수집을 위해 아래와 같이 개인정보를 맡기고, 그 과정에서 국외로 이전합니다.</p>
     <div class="table-wrap"><table>
       <tr><th>받는 자</th><th>맡기는 일</th><th>이전하는 나라</th><th>이전 항목</th><th>이전 시점·방법</th><th>보유 기간</th></tr>
       <tr><td>Google LLC (Firebase Authentication)</td><td>로그인, 계정 관리</td><td>미국</td><td>2의 로그인 계정 정보, 접속 정보</td><td>로그인할 때 인터넷으로</td><td>계정을 삭제할 때까지</td></tr>
       <tr><td>Google LLC (Google Analytics for Firebase)</td><td>사용 통계 집계</td><td>미국</td><td>5의 사용 통계</td><td>사용 통계가 켜져 있는 동안 앱을 쓸 때 인터넷으로</td><td>수집한 날부터 최대 14개월</td></tr>
+      <tr><td>Google LLC (Firebase Crashlytics)</td><td>앱 오류 수집·분석</td><td>미국</td><td>5의 앱 오류 기록</td><td>사용 통계가 켜져 있는 동안 오류가 났을 때 인터넷으로</td><td>수집한 날부터 90일</td></tr>
       <tr><td>Google LLC (Cloud Firestore)</td><td>동기화 메모 보관</td><td>일본(도쿄)</td><td>2의 동기화하는 메모</td><td>동기화가 켜져 있는 동안 메모를 고칠 때 인터넷으로</td><td>계정을 삭제할 때까지</td></tr>
       <tr><td>Google LLC (Cloud Functions, Cloud Firestore)</td><td>프리미엄 구매 확인, 구매 확인 기록 보관</td><td>일본(도쿄, 보관). 확인은 대한민국(서울)에서 합니다</td><td>6의 구매 확인 기록</td><td>로그인한 상태에서 구매를 계정에 연결할 때 인터넷으로</td><td>프리미엄을 제공하는 동안 (6)</td></tr>
       <tr><td>Google LLC (Firebase Authentication, Cloud Firestore)</td><td>사용 요약 보관, 로그인하지 않은 이용자의 무작위 식별자 발급</td><td>미국(식별자), 일본(도쿄, 보관)</td><td>5의 사용 요약</td><td>사용 통계가 켜져 있는 동안 앱을 쓸 때 인터넷으로</td><td>마지막 사용 뒤 14개월 (로그인한 이용자는 계정을 삭제할 때까지)</td></tr>
@@ -90,18 +91,19 @@
     </ul>
 
     <h2>5. 사용 통계</h2>
-    <p>어떤 꾸미기(테마·글꼴·속지·부착물·색·기울기)가 많이 쓰이고 어떤 것이 쓰이지 않는지, 프리미엄 안내가 도움이 되는지 알아 앱을 고치기 위해, Google Analytics for Firebase로 아래 정보를 익명으로 수집합니다. <strong>메모 글과 서식은 보내지 않습니다.</strong></p>
+    <p>어떤 꾸미기(테마·글꼴·속지·부착물·색·기울기)가 많이 쓰이고 어떤 것이 쓰이지 않는지, 프리미엄 안내가 도움이 되는지 알아 앱을 고치기 위해, Google Analytics for Firebase로 아래 정보를 익명으로 수집합니다. 또 앱이 멈추거나 오류가 난 원인을 찾아 고치기 위해 Firebase Crashlytics로 앱 오류 기록을 수집합니다. <strong>메모 글과 서식은 보내지 않습니다.</strong></p>
     <div class="table-wrap"><table>
       <tr><th>수집 항목</th><th>목적</th><th>보유 기간</th></tr>
       <tr><td>꾸미기 사용 기록: 메모에 쓰인 꾸미기 종류별 개수(하루 한 번), 메모 수, 꾸미기 창을 연 것, 고르거나 되돌린 꾸미기 종류, 잠긴 꾸미기를 누른 것</td><td>옵션 추가·정리 판단, 앱 개선</td><td>수집한 날부터 최대 14개월</td></tr>
       <tr><td>앱 사용 기록: 홈 화면 위젯 수(하루 한 번), 잠긴 꾸미기를 메모에 미리 입혀 본 것과 그 종류, 프리미엄 안내 화면을 연 것과 연 곳, 결제·복원의 결과(완료·취소·대기·실패)</td><td>무료·프리미엄 구성 판단, 앱 개선</td><td>수집한 날부터 최대 14개월</td></tr>
       <tr><td>Google Analytics가 함께 수집하는 정보: 앱 인스턴스 ID(앱을 설치할 때 만들어지는 임의의 값), 기기 정보(기종·운영체제·언어), 앱 버전, 국가·지역(IP 주소로 추정), 앱 첫 실행·사용 시간</td><td>통계 집계</td><td>수집한 날부터 최대 14개월</td></tr>
       <tr><td>사용 요약(운영자 서버에 보관): 서비스 이용자 식별자(로그인하지 않았으면 처음 실행 때 만드는 무작위 값), 로그인 여부, 메모 수·보드 수, 테마별 메모 수, 운영체제, 앱 버전, 기기 언어 설정, 마지막 사용 시각. 로그인했으면 로그인 계정의 이메일·로그인 방식도</td><td>이용자 수와 사용 현황 파악, 테마 정리 판단</td><td>마지막 사용 뒤 14개월 (로그인한 이용자는 계정을 삭제할 때까지)</td></tr>
+      <tr><td>앱 오류 기록(Firebase Crashlytics): 앱이 멈추거나 오류가 났을 때 오류 내용과 호출 경로, 오류가 난 시각, 기기 정보(기종·운영체제·언어·메모리와 저장 공간 등 그때의 기기 상태), 앱 버전, 설치마다 만드는 임의 식별자</td><td>오류를 찾아 고치기, 앱 안정성 개선</td><td>수집한 날부터 90일</td></tr>
     </table></div>
     <ul>
-      <li>광고 ID는 수집하지 않으며, 이 정보를 광고나 맞춤 광고에 쓰지 않습니다. Google Analytics 정보는 로그인 계정과 연결하지 않습니다.</li>
+      <li>광고 ID는 수집하지 않으며, 이 정보를 광고나 맞춤 광고에 쓰지 않습니다. Google Analytics 정보와 앱 오류 기록은 로그인 계정과 연결하지 않습니다.</li>
       <li>사용 요약은 로그인하지 않았으면 무작위 식별자로만 구분하고, 이름·이메일·광고 ID와 연결하지 않습니다. 로그인하면 로그인 전의 요약은 지우고 로그인 계정의 요약 하나만 남깁니다.</li>
-      <li>앱 설정 &gt; 정보 &gt; '사용 통계 보내기'를 끄면 그때부터 보내지 않고, 로그인하지 않은 이용자의 사용 요약은 서버에서 지웁니다.</li>
+      <li>앱 설정 &gt; 정보 &gt; '사용 통계 보내기'를 끄면 그때부터 보내지 않고, 로그인하지 않은 이용자의 사용 요약은 서버에서 지웁니다. 꺼 둔 동안 난 앱 오류는 기기에만 두었다가 다시 켜면 보냅니다.</li>
       <li>유럽 경제 지역·영국·스위스에서는 처음 실행할 때 묻는 동의를 받은 경우에만 보냅니다.</li>
     </ul>
 
@@ -146,11 +148,11 @@
 
   <section id="en" lang="en">
     <h1>Stickit Privacy Policy</h1>
-    <p class="date">Effective date: December 30, 2026 (previous: November 16, 2026) — changed: under Usage statistics, “Usage summary” (also kept for users who are not signed in, under a random ID) and “App usage” (number of widgets, previews of locked decorations, views of the Premium screen, and purchase or restore results); under Purchases, the purchase verification record kept on our server when Premium is linked to your sign-in account; related sections updated to match</p>
+    <p class="date">Effective date: January 6, 2027 (previous: December 30, 2026) — changed: under Usage statistics, “Crash and error reports” (sent with Firebase Crashlytics when the App crashes or hits an error); related sections updated to match</p>
     <p>SoSoLab (“we”) operates the Stickit app (붙임 / ペタッと / 贴贴 / 貼貼, the “App”).</p>
 
     <h2>Your notes</h2>
-    <p>If you don't sign in, your notes and their appearance are stored only on your device and are never sent to us or anyone else; uninstalling the App deletes them. If usage statistics are on, anonymous counts (such as the number of notes and decoration types) and app usage are sent, never note text; see Usage statistics below. Notes you choose to share (as text or an image) go only to the app you pick. Notes are stored on a server only if you are a Premium user who turns on sync and signs in.</p>
+    <p>If you don't sign in, your notes and their appearance are stored only on your device and are never sent to us or anyone else; uninstalling the App deletes them. If usage statistics are on, anonymous counts (such as the number of notes and decoration types), app usage and crash reports are sent, never note text; see Usage statistics below. Notes you choose to share (as text or an image) go only to the app you pick. Notes are stored on a server only if you are a Premium user who turns on sync and signs in.</p>
 
     <h2>Sign-in and sync (Premium, optional)</h2>
     <p>Signing in is optional; every feature except sync works without it. When you sign in with Google or Apple to turn on sync, we process:</p>
@@ -170,14 +172,15 @@
     <p>In the EEA, the UK and Switzerland we ask for consent before showing ads; you can change it any time in Settings &gt; About &gt; Ad privacy settings. You can reset your advertising ID or opt out of personalized ads in your device settings.</p>
 
     <h2>Usage statistics</h2>
-    <p>To learn which decorations (theme, font, paper, attachment, color, tilt) are used and which are not, and whether the Premium screen is helpful, so we can improve the App, we collect the following anonymously with Google Analytics for Firebase (Google LLC, United States). <strong>Note text and formatting are never sent.</strong></p>
+    <p>To learn which decorations (theme, font, paper, attachment, color, tilt) are used and which are not, and whether the Premium screen is helpful, so we can improve the App, we collect the following anonymously with Google Analytics for Firebase (Google LLC, United States). To find and fix crashes and errors, we also collect crash and error reports with Firebase Crashlytics (Google LLC, United States). <strong>Note text and formatting are never sent.</strong></p>
     <ul>
       <li><strong>Decoration usage:</strong> how many notes use each decoration type (once a day), number of notes, opening the decoration panel, decorations picked or undone, and taps on locked decorations.</li>
       <li><strong>App usage:</strong> number of home screen widgets (once a day), which locked decorations you preview on a note, opening the Premium screen and where you opened it from, and the result of a purchase or restore (completed, canceled, pending or failed) — to decide what is free and what is Premium.</li>
       <li><strong>Collected automatically by Google Analytics:</strong> app instance ID (a random value created on install), device information (model, OS, language), app version, country/region (estimated from IP address), first open and engagement time.</li>
       <li><strong>Usage summary (kept on our server, Cloud Firestore in Tokyo):</strong> a user identifier (if you are not signed in, a random value created on first launch), whether you are signed in, number of notes and boards, number of notes per theme, OS, app version, device language and last use time — plus your email and sign-in method if you are signed in. Kept until 14 months after your last use (until you delete your account if signed in). If you are not signed in it is identified only by the random value and not linked to your name, email or advertising ID; when you sign in, the summary from before sign-in is deleted.</li>
+      <li><strong>Crash and error reports (Firebase Crashlytics):</strong> when the App crashes or hits an error, the error and its stack trace, when it happened, device information (model, OS, language, and device state such as free memory and storage), app version and a random identifier created per install — to find and fix errors. Kept for 90 days and not linked to your sign-in account.</li>
     </ul>
-    <p>Google Analytics data is kept for up to 14 months and is not linked to your sign-in account. We do not collect your advertising ID or use this data for ads. Turn it off any time in Settings &gt; About &gt; Send usage statistics; we then stop sending and delete the usage summary of users who are not signed in. In the EEA, the UK and Switzerland it is sent only if you consent when first asked.</p>
+    <p>Google Analytics data is kept for up to 14 months and is not linked to your sign-in account. We do not collect your advertising ID or use this data for ads. Turn it off any time in Settings &gt; About &gt; Send usage statistics; we then stop sending and delete the usage summary of users who are not signed in. Errors that happen while it is off stay on your device and are sent if you turn it back on. In the EEA, the UK and Switzerland it is sent only if you consent when first asked.</p>
 
     <h2>Purchases</h2>
     <p>Premium is a one-time in-app purchase processed by Google Play or the App Store. We do not receive your payment details, or your name or email, from the store. If usage statistics are on, the result of a purchase or restore is sent anonymously as described above.</p>
@@ -209,6 +212,6 @@
 
   <footer>© <span class="cy">2027</span> SoSoLab</footer>
 </main>
-<script>document.querySelectorAll(".cy").forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.querySelectorAll(".cy").forEach(e=>e.textContent=Math.max(2027,new Date().getFullYear()))</script>
 </body>
 </html>
