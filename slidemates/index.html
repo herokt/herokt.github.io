@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>다같이 미끄럼 · Slide Mates</title>
 <meta name="description" content="스와이프 한 번에 모든 말이 다 같이 미끄러지는 얼음 퍼즐, 다같이 미끄럼(Slide Mates) 지원 페이지">
+<!-- 메신저·SNS 링크 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Slide Mates">
+<meta property="og:title" content="다같이 미끄럼 · Slide Mates">
+<meta property="og:description" content="한 번 밀면 다 같이 미끄러지는 얼음 퍼즐. 설치 없이 바로 한 판 해 보세요!">
+<meta property="og:url" content="https://herokt.github.io/slidemates/">
+<meta property="og:image" content="https://herokt.github.io/slidemates/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
 <style>
   :root { --bg: #EEF5FC; --card: #FFFFFF; --ink: #16233F; --sub: #5B6B86; --line: #D6E3F2; --accent: #2F6FD6; }
   @media (prefers-color-scheme: dark) {
@@ -34,11 +44,12 @@
     </div>
   </header>
 
-  <!-- 앱 공유 링크(?d= ?l= ?w=)로 들어오면 보이는 카드 (slidemates/store/web/share.html) -->
+  <!-- 앱 공유 링크(?d= ?l= ?w=)로 들어오면 보이는 카드. 폰이면 설치 없이 해 보는 체험판(play.html, tool/playable_build.py --web)으로 보낸다. -->
   <div id="share-card" style="display:none;margin:16px 0;padding:18px 20px;border-radius:16px;background:linear-gradient(135deg,#1b2140,#2f3f6b);color:#fff;font-family:system-ui,sans-serif">
     <div style="font-size:13px;opacity:.8" id="share-kicker"></div>
     <div style="font-size:22px;font-weight:800;margin:4px 0 10px" id="share-title"></div>
     <div style="font-size:14px;opacity:.9;margin-bottom:14px" id="share-body"></div>
+    <a id="share-try" href="play.html" style="display:inline-block;margin:0 8px 8px 0;padding:10px 18px;border-radius:999px;background:#ffd84a;color:#1b2140;font-weight:800;text-decoration:none"></a>
     <a id="share-play" style="display:inline-block;margin:0 8px 8px 0;padding:10px 16px;border-radius:999px;background:#3cc651;color:#fff;font-weight:700;text-decoration:none">Google Play</a>
     <a id="share-ios" style="display:inline-block;margin:0 8px 8px 0;padding:10px 16px;border-radius:999px;background:#fff;color:#1b2140;font-weight:700;text-decoration:none">App Store</a>
   </div>
@@ -51,13 +62,13 @@
     var lang = (navigator.language || 'en').slice(0, 2);
     var T = {
       ko: { kicker: '친구가 보낸 도전', daily: function (n) { return '오늘의 퍼즐 #' + n; }, level: function (n) { return '레벨 ' + n; }, weekly: function (n) { return '주간 빙원 ' + n + '주차'; },
-            body: '한 번 밀면 모든 말이 다 같이 미끄러지는 얼음 퍼즐. 앱을 받고 같은 판에 도전해 보세요!' },
+            body: '한 번 밀면 모든 말이 다 같이 미끄러지는 얼음 퍼즐. 먼저 한 판 해 보고, 앱에서 같은 판에 도전해 보세요!', go: '바로 해 보기' },
       en: { kicker: 'A challenge from a friend', daily: function (n) { return 'Daily Puzzle #' + n; }, level: function (n) { return 'Level ' + n; }, weekly: function (n) { return 'Weekly Ice, week ' + n; },
-            body: 'One swipe and every piece slides together. Get the app and try the same board!' },
+            body: 'One swipe and every piece slides together. Try a round right here, then take on the same board in the app!', go: 'Try it now' },
       ja: { kicker: '友だちからの挑戦状', daily: function (n) { return '今日のパズル #' + n; }, level: function (n) { return 'レベル ' + n; }, weekly: function (n) { return '今週の氷原 第' + n + '週'; },
-            body: 'ひとなでで全部のコマがいっしょにすべる氷のパズル。アプリを入れて同じ面に挑戦しよう！' },
+            body: 'ひとなでで全部のコマがいっしょにすべる氷のパズル。まずここで1面あそんで、アプリで同じ面に挑戦しよう！', go: 'すぐあそぶ' },
       zh: { kicker: '朋友发来的挑战', daily: function (n) { return '每日谜题 #' + n; }, level: function (n) { return '第 ' + n + ' 关'; }, weekly: function (n) { return '每周冰原 第 ' + n + ' 周'; },
-            body: '滑动一次，所有棋子一起滑的冰雪解谜。下载应用，挑战同一关！' }
+            body: '滑动一次，所有棋子一起滑的冰雪解谜。先在这里玩一关，再到应用里挑战同一关！', go: '马上试玩' }
     };
     var t = T[lang] || T.en;
     var title = null;
@@ -68,15 +79,15 @@
     document.getElementById('share-kicker').textContent = t.kicker;
     document.getElementById('share-title').textContent = title;
     document.getElementById('share-body').textContent = t.body;
+    document.getElementById('share-try').textContent = '▶ ' + t.go;
     document.getElementById('share-play').href = PLAY;
     if (APPSTORE) document.getElementById('share-ios').href = APPSTORE;
     else document.getElementById('share-ios').style.display = 'none';
     document.getElementById('share-card').style.display = 'block';
-    // 폰이면 그 스토어로 바로 보낸다 (링크 미리보기 봇은 보내지 않는다).
+    // 폰이면 스토어 대신 체험판으로 보낸다: 한 판 해 본 뒤 설치 버튼을 누른다 (링크 미리보기 봇은 보내지 않는다).
     var ua = navigator.userAgent;
     if (/bot|crawl|facebook|kakao|slack|twitter|discord/i.test(ua)) return;
-    if (/android/i.test(ua)) location.replace(PLAY);
-    else if (APPSTORE && /iphone|ipad|ipod/i.test(ua)) location.replace(APPSTORE);
+    if (/android|iphone|ipad|ipod/i.test(ua)) location.replace('play.html');
   })();
   </script>
 
@@ -114,6 +125,6 @@
 
   <footer>© <span class="cy">2027</span> SoSoLab</footer>
 </main>
-<script>document.querySelectorAll(".cy").forEach(e=>e.textContent=new Date().getFullYear())</script>
+<script>document.querySelectorAll(".cy").forEach(e=>e.textContent=Math.max(2027,new Date().getFullYear()))</script>
 </body>
 </html>
